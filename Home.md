@@ -1,7 +1,8 @@
 # Welcome to the CB_Activity wiki!
 
-
 Here's the semi-automatic instruction.
+
+The entire tool requires access to your superadmin/CB Admin account. Else nothing will work.
 
 It's possible to just download and copy this Sheets template.
 
@@ -9,11 +10,11 @@ It's possible to just download and copy this Sheets template.
 
 Then you need to activate a trigger in your script.
 So open the **Script Editor** in the _Tools_ menu.
-Go to Edit, Current project's triggers, and Add Trigger.
+Go to _Edit_, _Current project's triggers_, and _Add Trigger_.
 
 Choose function _listCrOS_, deployment _Head_, event source _Time-driven_, trigger type _Hour timer_, and interval _Every hour_. Also pick a notification setting, I suggest _Notify me daily_. Save.
 
-I definitely recommend you read the contents of the script (three) before running any functions. If for nothing else at least so you know it looks like it'll only do what I say. Click Tools /Script editor in the Sheets menu to open it to read.
+I definitely recommend you read the contents of the script before running any functions. If for nothing else at least so you know it looks like it'll only do what I say.
 
 **The scripts can't do anything at all until you authorise them.**
 
@@ -22,8 +23,6 @@ I've run the automatic export from a domain with 23 500 devices, without getting
 Now, this is not as fancy as GAT+, Gopher for Chrome, BetterCloud or Fleet or other such professional tools, but it has two advantages. It's free, and, for a lot of people, easier than doing the management with GAM.
 
 **GAM/GAMADV-XTD3** can, of course, do all this, but it requires a steady hand.
-
-Allow access to your superadmin/CB Admin account. Else nothing will work.
 
 If you don't want to create a Sheet copy, the script is also available here in this repo.
 
