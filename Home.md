@@ -6,6 +6,8 @@ The entire tool requires access to your superadmin/CB Admin account. Else nothin
 
 It's possible to just download and copy this Sheets template.
 
+Do note that if you're in a country where comma (,) is used as a delimiter in Sheets formulas, you may have to replace all my semi-colons (;) as that's what's used in Sweden. Sorry.
+
 [CB_Activity Sheets template](https://docs.google.com/spreadsheets/d/1mKHUFv1ursNCSVLJVWyhpvuFsV5N3_GVOmCDSupd14E/copy)
 
 Then you need to activate a trigger in your script.
