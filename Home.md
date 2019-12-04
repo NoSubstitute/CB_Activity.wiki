@@ -1,9 +1,7 @@
 # Welcome to the CB_Activity wiki!
 
-I will add more instructions here shortly!
-specifically on how to install the script manually.
 
-For now, here's the semi-automatic instruction.
+Here's the semi-automatic instruction.
 
 It's possible to just download and copy this Sheets template.
 
