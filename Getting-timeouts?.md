@@ -8,7 +8,7 @@ Here's how you can upload fresh device data into the same sheet again and again.
 
 The gam command below will upload devices to the sheet called **Devices**, filter only those that are _active_ and are tagged as _Chromebox_ models.
 
-`gam config csv_output_row_filter "'^model$:regex:Chromebox','^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheSheet tdtitle "CB_Activity" tdsheet Devices tdupdatesheet true print cros fields serialNumber,ou,lastSync,model,recentusers,status listlimit 1`
+`gam config csv_output_row_filter "'^model$:regex:Chromebox','^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheCB_ActivitySheet tdtitle "CB_Activity" tdsheet Devices tdupdatesheet true print cros fields serialNumber,ou,lastSync,model,recentusers,status listlimit 1`
 
 These are just my filters, no need to have them, but _Deprovisioned_ devices, for example, aren't that relevant for [CB_LookUp](https://github.com/NoSubstitute/CB_LookUp).
 
