@@ -8,7 +8,7 @@ It's possible to just download and copy this Sheets template.
 
 Do note that if you're in a country where comma (,) is used as a delimiter in Sheets formulas, you may have to replace all my semi-colons (;) as that's what's used in Sweden. Sorry.
 
-[CB_Activity Sheets template](https://docs.google.com/spreadsheets/d/1mKHUFv1ursNCSVLJVWyhpvuFsV5N3_GVOmCDSupd14E/copy)
+[CB_Activity Sheets template](https://docs.google.com/spreadsheets/d/1-1WhWZ4YdziuJQ9p4kxQxNEGDRLmJp2_-2ebuzkVbOU/copy)
 
 Then you need to activate a trigger in your script.
 So open the **Script Editor** in the _Tools_ menu.
