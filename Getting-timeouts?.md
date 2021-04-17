@@ -10,6 +10,10 @@ The gam command below will upload devices to the sheet called **Devices**, filte
 
 `gam config csv_output_row_filter "'^model$:regex:Chromebox','^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheCB_ActivitySheet tdtitle "CB_Activity" tdsheet Devices tdupdatesheet true print cros fields serialNumber,ou,lastSync,model,recentusers,status listlimit 1`
 
+Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). this time filtering only _active_ devices, of any kind.
+
+`time gam config csv_output_row_filter "'^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheCB_ActivityGAMSheet tdtitle "CB_Activity-Link-GAM" tdsheet DevicesGAM tdupdatesheet true redirect stdout ./logfile.log redirect stderr stdout print cros fields ou,serialNumber,lastSync,status,recentusers,activeTimeRanges listlimit 1`
+
 These are just my filters, no need to have them, but _Deprovisioned_ devices, for example, aren't that relevant for [CB_LookUp](https://github.com/NoSubstitute/CB_LookUp).
 
 If you only want to skip deprovisioned devices you could instead use a _drop filter_ only.
