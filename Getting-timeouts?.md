@@ -1,11 +1,11 @@
 ## When you have many devices, you will eventually run into timeouts.
-The script simply can't run through all devices before it crashes. It's simple, really. Every time you introduce a column, you also introduce another 32000 (or how many devices you have) cells of data.
+The script simply can't run through all devices before it times out. It's simple, really. Every time you introduce a column, you also introduce another 32000 (or how many devices you have) cells of data.
 
 ## Current version
 
-Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). this time filtering only _active_ devices, of any kind.
+Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). This time filtering only _active_ devices, of any kind.
 
-It will upload fresh data to the **DevicesGAM** sheet, and then in the **Devices** sheet I manipulate that data to look like I want.
+It will upload fresh data to the **DevicesGAM** sheet, and then in the **AdjustData** sheet I manipulate that data to look like I want it, while minimising the amount of data that ends up the **Devices** sheet which will speed up the query from [CB_LookUp](https://github.com/NoSubstitute/CB_LookUp).
 
 `time gam config csv_output_row_filter "'^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheCB_ActivityGAMSheet tdtitle "CB_Activity-Link-GAM" tdsheet DevicesGAM tdupdatesheet true redirect stdout ./logfile.log redirect stderr stdout print cros fields ou,serialNumber,lastSync,status,recentusers,activeTimeRanges listlimit 1`
 
