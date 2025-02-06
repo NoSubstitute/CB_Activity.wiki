@@ -24,7 +24,7 @@ I've run the automatic export from a domain with 23 500 devices, without getting
 
 Now, this is not as fancy as GAT+, Gopher for Chrome, BetterCloud or Fleet or other such professional tools, but it has two advantages. It's free, and, for a lot of people, easier than doing the management with GAM.
 
-**GAM/GAMADV-XTD3** can, of course, do all this, but it requires a steady hand.
+**GAM7/GAMADV-XTD3** can, of course, do all this, but it requires a steady hand.
 
 If you don't want to create a Sheet copy, the script is also available here in this repo.
 
