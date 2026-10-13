@@ -3,7 +3,7 @@ The script simply can't run through all devices before it times out. It's simple
 
 ## Current version
 
-Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). This time excluding _deprovisioned_ devices.
+Here's how I currently use [GAM](https://github.com/GAM-team/GAM) to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). This time excluding _deprovisioned_ devices.
 
 It will upload fresh data to the **DevicesGAM** sheet, and then in the **AdjustData** sheet I manipulate that data to look like I want it, while minimising the amount of data that ends up the **Devices** sheet which will speed up the query from [CB_LookUp](https://github.com/NoSubstitute/CB_LookUp).
 
